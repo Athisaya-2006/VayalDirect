@@ -1,0 +1,55 @@
+{
+  "+919128": {
+    "uid": "BUY-6YEO",
+    "name": "ATHISAYA",
+    "phone": "+919128",
+    "email": "athisayavishnu28@gmail.com",
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": ""
+    },
+    "onboardingComplete": false,
+    "totalSpent": 0,
+    "ordersCount": 0,
+    "joined": "2026-03-31T05:45:17.477Z",
+    "orderHistory": []
+  },
+  "+918610183580": {
+    "uid": "BUY-2E9Y",
+    "name": "ATHISAYA",
+    "phone": "+918610183580",
+    "email": "athisayavishnu28@gmail.com",
+    "verified": false,
+    "bankDetails": {
+      "bankName": "Indian overseas bank",
+      "accountName": "Athisaya",
+      "accountNumber": "12323e4574865",
+      "ifscCode": "vican1236"
+    },
+    "onboardingComplete": true,
+    "totalSpent": 0,
+    "ordersCount": 0,
+    "joined": "2026-03-31T06:30:34.619Z",
+    "orderHistory": []
+  },
+  "+918610183582": {
+    "uid": "BUY-HDV4",
+    "name": "Vishnu",
+    "phone": "+918610183582",
+    "email": "vishnu28@gmail.com",
+    "verified": false,
+    "bankDetails": {
+      "bankName": "sbi",
+      "accountName": "VISHNU",
+      "accountNumber": "12323e235782",
+      "ifscCode": "vican1236"
+    },
+    "onboardingComplete": true,
+    "totalSpent": 0,
+    "ordersCount": 0,
+    "joined": "2026-03-31T07:58:46.910Z",
+    "orderHistory": []
+  }
+}

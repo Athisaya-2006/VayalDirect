@@ -1,0 +1,674 @@
+{
+  "+918610183580": {
+    "uid": "FARM-10183580-1774905554457",
+    "name": "ATHISAYA",
+    "phone": "+918610183580",
+    "village": "Trichy",
+    "landAcres": 15,
+    "crops": [
+      {
+        "name": "Rice",
+        "quantity": 200
+      }
+    ],
+    "deliverers": 3,
+    "vehicles": [
+      {
+        "type": "Motorcycle",
+        "count": 2
+      }
+    ],
+    "bankDetails": {
+      "email": "test@example.com",
+      "bankName": "Test Bank",
+      "accountName": "Test User",
+      "accountNumber": "1234567890",
+      "ifscCode": "TEST0001"
+    },
+    "onboardingComplete": true,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T21:19:14.457Z"
+  },
+  "+912584961235": {
+    "uid": "FARM-VFQ3",
+    "name": "Akash",
+    "phone": "+912584961235",
+    "village": "Chennai",
+    "landAcres": 50,
+    "crops": [
+      {
+        "name": "Tomato",
+        "quantity": 145
+      },
+      {
+        "name": "Cabbage",
+        "quantity": 82
+      },
+      {
+        "name": "Turmeric",
+        "quantity": 140
+      },
+      {
+        "name": "Potato",
+        "quantity": 240
+      },
+      {
+        "name": "Mango",
+        "quantity": 280
+      }
+    ],
+    "deliverers": 5,
+    "vehicles": [
+      {
+        "type": "Large Truck",
+        "count": 3
+      },
+      {
+        "type": "Auto-Rickshaw",
+        "count": 4
+      },
+      {
+        "type": "Cart",
+        "count": 2
+      }
+    ],
+    "bankDetails": {
+      "email": "akash@gmail.com",
+      "bankName": "SBI",
+      "accountName": "AKASH",
+      "accountNumber": "a123sbi132",
+      "ifscCode": "sbi2345"
+    },
+    "onboardingComplete": true,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": null,
+    "joined": "2026-03-30T22:19:22.284Z",
+    "delivererDetails": [
+      {
+        "id": "DEL-ZV6",
+        "name": "Suresh Kumar",
+        "phone": "+914807780602",
+        "vehicle": "🚴 Bicycle",
+        "fuel": "🔋 Electric",
+        "tnNumber": "TN93 CD 3860",
+        "status": "🟢 Online",
+        "rating": "4.7"
+      },
+      {
+        "id": "DEL-Q13",
+        "name": "Ravi Malik",
+        "phone": "+918236170252",
+        "vehicle": "🛒 Cart",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN45 CD 9441",
+        "status": "🟢 Online",
+        "rating": "4.7"
+      },
+      {
+        "id": "DEL-MTN",
+        "name": "Suresh Singh",
+        "phone": "+919324432814",
+        "vehicle": "🛵 Auto",
+        "fuel": "🔋 Electric",
+        "tnNumber": "TN27 CD 9445",
+        "status": "🟢 Online",
+        "rating": "4.2"
+      },
+      {
+        "id": "DEL-23M",
+        "name": "Harish Malik",
+        "phone": "+915829708467",
+        "vehicle": "🏍️ Motorcycle",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN51 CD 1810",
+        "status": "🔴 Offline",
+        "rating": "4.4"
+      },
+      {
+        "id": "DEL-SJT",
+        "name": "Kumar Sharma",
+        "phone": "+912506338708",
+        "vehicle": "🚛 Truck",
+        "fuel": "⛽ Diesel",
+        "tnNumber": "TN32 AB 6130",
+        "status": "🔴 Offline",
+        "rating": "4.8"
+      }
+    ],
+    "landDocuments": [],
+    "listings": [],
+    "orderHistory": [],
+    "reviews": []
+  },
+  "+919186101835": {
+    "uid": "FARM-HN3T",
+    "name": "Akash",
+    "phone": "+919186101835",
+    "village": "Chennai",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T22:39:03.935Z"
+  },
+  "+919186101836": {
+    "uid": "FARM-SFTF",
+    "name": "Akash",
+    "phone": "+919186101836",
+    "village": "Chennai",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T22:42:04.533Z"
+  },
+  "+919124680": {
+    "uid": "FARM-O53J",
+    "name": "as",
+    "phone": "+919124680",
+    "village": "Trichy",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T22:43:02.003Z"
+  },
+  "+919080130471": {
+    "uid": "FARM-QPD2",
+    "name": "Akash",
+    "phone": "+919080130471",
+    "village": "coimbatore",
+    "landAcres": 25,
+    "crops": [
+      {
+        "name": "Brinjal",
+        "quantity": 52
+      },
+      {
+        "name": "Potato",
+        "quantity": 52
+      },
+      {
+        "name": "Milk",
+        "quantity": 62
+      }
+    ],
+    "deliverers": 4,
+    "vehicles": [
+      {
+        "type": "Medium Truck",
+        "count": 3
+      },
+      {
+        "type": "Large Truck",
+        "count": 2
+      }
+    ],
+    "bankDetails": {
+      "email": "Akash@gmail.com",
+      "bankName": "Indian overseas bank",
+      "accountName": "Akash",
+      "accountNumber": "12323e457482",
+      "ifscCode": "visnceoef3223"
+    },
+    "onboardingComplete": true,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T22:54:23.026Z"
+  },
+  "+919876543210": {
+    "uid": "FARM-CZB1",
+    "name": "Test User",
+    "phone": "+919876543210",
+    "village": "Test Village",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-30T22:57:20.988Z"
+  },
+  "+910801304712": {
+    "uid": "FARM-L3ZR",
+    "name": "vishnu",
+    "phone": "+910801304712",
+    "village": "Chennai",
+    "landAcres": 15,
+    "crops": [
+      {
+        "name": "Coriander",
+        "quantity": 550
+      },
+      {
+        "name": "Onion",
+        "quantity": 230
+      },
+      {
+        "name": "Potato",
+        "quantity": 320
+      },
+      {
+        "name": "Coconut",
+        "quantity": 130
+      }
+    ],
+    "deliverers": 4,
+    "vehicles": [
+      {
+        "type": "Large Truck",
+        "count": 2
+      },
+      {
+        "type": "Small Truck",
+        "count": 2
+      },
+      {
+        "type": "Cart",
+        "count": 2
+      }
+    ],
+    "bankDetails": {
+      "email": "vishnu@gmail.com",
+      "bankName": "Canara bank",
+      "accountName": "VISHNU",
+      "accountNumber": "96321478",
+      "ifscCode": "vican1236"
+    },
+    "onboardingComplete": true,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": null,
+    "joined": "2026-03-30T23:02:32.937Z",
+    "delivererDetails": [
+      {
+        "id": "DEL-5S7",
+        "name": "Kumar Patel",
+        "phone": "+917802625775",
+        "vehicle": "🛒 Cart",
+        "fuel": "🔋 Electric",
+        "tnNumber": "TN27 CD 2666",
+        "status": "🔴 Offline",
+        "rating": "5.0"
+      },
+      {
+        "id": "DEL-BXH",
+        "name": "Rajesh Malik",
+        "phone": "+918032868695",
+        "vehicle": "🛵 Auto",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN60 CD 2374",
+        "status": "🟢 Online",
+        "rating": "5.0"
+      },
+      {
+        "id": "DEL-R1U",
+        "name": "Bhuvan Rao",
+        "phone": "+913862793777",
+        "vehicle": "🏍️ Motorcycle",
+        "fuel": "⛽ Diesel",
+        "tnNumber": "TN69 CD 6750",
+        "status": "🔴 Offline",
+        "rating": "4.0"
+      },
+      {
+        "id": "DEL-3GP",
+        "name": "Muthu Sharma",
+        "phone": "+915351522451",
+        "vehicle": "🛒 Cart",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN24 CD 5770",
+        "status": "🟢 Online",
+        "rating": "4.4"
+      }
+    ],
+    "landDocuments": [],
+    "listings": [],
+    "orderHistory": [],
+    "reviews": []
+  },
+  "+919174123": {
+    "uid": "FARM-PLMQ",
+    "name": "boomi",
+    "phone": "+919174123",
+    "village": "salem",
+    "landAcres": 45,
+    "crops": [
+      {
+        "name": "Spinach",
+        "quantity": 210
+      },
+      {
+        "name": "Sugarcane",
+        "quantity": 350
+      },
+      {
+        "name": "Rice",
+        "quantity": 450
+      },
+      {
+        "name": "Carrot",
+        "quantity": 250
+      },
+      {
+        "name": "Milk",
+        "quantity": 230
+      }
+    ],
+    "deliverers": 5,
+    "vehicles": [
+      {
+        "type": "Large Truck",
+        "count": 10
+      },
+      {
+        "type": "Small Truck",
+        "count": 4
+      },
+      {
+        "type": "Cart",
+        "count": 2
+      }
+    ],
+    "bankDetails": {
+      "email": "boomi@gmail.com",
+      "bankName": "Indian overseas bank",
+      "accountName": "BOOMIKA",
+      "accountNumber": "7412374123",
+      "ifscCode": "adfsawe"
+    },
+    "onboardingComplete": true,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": null,
+    "joined": "2026-03-30T23:05:57.911Z",
+    "delivererDetails": [
+      {
+        "id": "DEL-VSA",
+        "name": "Muthu Nair",
+        "phone": "+915142117823",
+        "vehicle": "🚛 Truck",
+        "fuel": "🔋 Electric",
+        "tnNumber": "TN30 AB 2889",
+        "status": "🟢 Online",
+        "rating": "4.3"
+      },
+      {
+        "id": "DEL-B37",
+        "name": "Harish Babu",
+        "phone": "+919296972681",
+        "vehicle": "🚛 Truck",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN55 AB 6950",
+        "status": "🟢 Online",
+        "rating": "4.6"
+      },
+      {
+        "id": "DEL-GT6",
+        "name": "Rajesh Dey",
+        "phone": "+914684688189",
+        "vehicle": "🏍️ Motorcycle",
+        "fuel": "⛽ Petrol",
+        "tnNumber": "TN32 CD 3781",
+        "status": "🟢 Online",
+        "rating": "5.0"
+      },
+      {
+        "id": "DEL-I2N",
+        "name": "Kumar Rao",
+        "phone": "+917347260304",
+        "vehicle": "🚴 Bicycle",
+        "fuel": "🔋 Electric",
+        "tnNumber": "TN62 CD 3869",
+        "status": "🟢 Online",
+        "rating": "4.8"
+      },
+      {
+        "id": "DEL-85D",
+        "name": "Harish Malik",
+        "phone": "+918237190074",
+        "vehicle": "🚛 Truck",
+        "fuel": "⛽ Diesel",
+        "tnNumber": "TN48 AB 9851",
+        "status": "🟢 Online",
+        "rating": "4.4"
+      }
+    ],
+    "landDocuments": [],
+    "listings": [],
+    "orderHistory": [],
+    "reviews": []
+  },
+  "+919112345": {
+    "uid": "FARM-V013",
+    "name": "janu",
+    "phone": "+919112345",
+    "village": "tanjore",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T05:48:13.007Z"
+  },
+  "+9191123456": {
+    "uid": "FARM-SK6D",
+    "name": "janu",
+    "phone": "+9191123456",
+    "village": "tanjore",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T05:53:08.909Z"
+  },
+  "+9191741147": {
+    "uid": "FARM-KI7I",
+    "name": "newuser",
+    "phone": "+9191741147",
+    "village": "Trichy",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T05:59:08.243Z"
+  },
+  "+9191852852": {
+    "uid": "FARM-9LLM",
+    "name": "harini",
+    "phone": "+9191852852",
+    "village": "salem",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T06:08:05.168Z"
+  },
+  "+912492392474": {
+    "uid": "FARM-EUG2",
+    "name": "hg",
+    "phone": "+912492392474",
+    "village": "Chennai",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T07:52:56.549Z"
+  },
+  "+9191232491": {
+    "uid": "FARM-7NGF",
+    "name": "newuser",
+    "phone": "+9191232491",
+    "village": "Chennai",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T08:16:03.866Z"
+  },
+  "+911123456789": {
+    "uid": "FARM-U3LI",
+    "name": "newuser",
+    "phone": "+911123456789",
+    "village": "Trichy",
+    "landAcres": 0,
+    "crops": [],
+    "deliverers": 0,
+    "vehicles": [],
+    "bankDetails": {
+      "accountName": "",
+      "accountNumber": "",
+      "ifscCode": "",
+      "bankName": "",
+      "email": ""
+    },
+    "onboardingComplete": false,
+    "mainCrop": "Coconut",
+    "farmSize": "2",
+    "totalEarnings": 0,
+    "ordersToday": 0,
+    "rating": "4.9",
+    "joined": "2026-03-31T08:21:59.183Z"
+  }
+}
